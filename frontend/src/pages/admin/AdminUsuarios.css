@@ -1,0 +1,237 @@
+.admin-usuarios-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.page-subtitle {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.btn-info {
+  background-color: var(--info-color);
+  color: white;
+}
+
+.btn-info:hover {
+  background-color: #2563eb;
+}
+
+.modal-large {
+  max-width: 700px;
+}
+
+.citas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.cita-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: var(--light-bg);
+  border-radius: 8px;
+  gap: 20px;
+}
+
+.cita-info h4 {
+  margin-bottom: 8px;
+  color: var(--text-primary);
+  font-size: 16px;
+}
+
+.cita-info p {
+  margin: 5px 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* Reutilizando estilos comunes */
+.admin-usuarios-page .admin-page-header {
+  margin-bottom: 30px;
+}
+
+.admin-usuarios-page .admin-page-header h1 {
+  font-size: 32px;
+  color: var(--text-primary);
+  margin-bottom: 5px;
+}
+
+.admin-usuarios-page .admin-table-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.admin-usuarios-page .admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1000px;
+}
+
+.admin-usuarios-page .admin-table th,
+.admin-usuarios-page .admin-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.admin-usuarios-page .admin-table th {
+  background-color: var(--light-bg);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-usuarios-page .admin-table td {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.admin-usuarios-page .admin-table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.admin-usuarios-page .admin-table tbody tr:hover {
+  background-color: var(--light-bg);
+}
+
+.admin-usuarios-page .table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-usuarios-page .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.admin-usuarios-page .modal-content {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.admin-usuarios-page .modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 32px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  line-height: 1;
+  transition: color 0.3s;
+}
+
+.admin-usuarios-page .modal-close:hover {
+  color: var(--text-primary);
+}
+
+.admin-usuarios-page .modal-content h2 {
+  margin-bottom: 25px;
+  padding-right: 30px;
+  color: var(--text-primary);
+}
+
+.admin-usuarios-page .admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-usuarios-page .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-usuarios-page .form-group label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.admin-usuarios-page .form-group input,
+.admin-usuarios-page .form-group select {
+  padding: 12px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.admin-usuarios-page .form-group input:focus,
+.admin-usuarios-page .form-group select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.admin-usuarios-page .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.admin-usuarios-page .form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .admin-usuarios-page .admin-table-container {
+    padding: 10px;
+  }
+
+  .admin-usuarios-page .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-usuarios-page .table-actions {
+    flex-direction: column;
+  }
+
+  .admin-usuarios-page .modal-content {
+    padding: 20px;
+  }
+
+  .admin-usuarios-page .form-actions {
+    flex-direction: column;
+  }
+
+  .admin-usuarios-page .form-actions .btn {
+    width: 100%;
+  }
+
+  .cita-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
